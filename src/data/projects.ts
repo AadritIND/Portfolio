@@ -8,27 +8,46 @@ import type { Project } from "./types";
  */
 export const PROJECTS: Project[] = [
   {
-    "category": "WEBSITES",
-    "categoryLabel": "F1 Fan Site",
-    "tagline": "APEX Race Culture — multi-backend Formula 1 fan site",
-    "description": "APEX Race Culture — a multi-backend Formula 1 fan site for race culture, season data and visuals.",
+    "category": "APPS",
+    "categoryLabel": "Application",
+    "tagline": "syncBeat - listen together, perfectly in sync. Windows app with Cloudflare room relay and instant room cleanup.",
+    "description": "syncBeat - listen together, perfectly in sync. Windows app with Cloudflare room relay and instant room cleanup.",
     "language": "JavaScript",
     "tags": [
-      "F1",
-      "Fan Site",
-      "Multi-Backend"
+      "JavaScript",
+      "GitHub"
     ],
     "status": "active",
-    "id": "formula-1",
-    "name": "Formula-1",
-    "githubUrl": "https://github.com/AadritIND/Formula-1",
-    "liveUrl": "https://formularace.vercel.app",
+    "id": "syncbeat",
+    "name": "syncbeat",
+    "githubUrl": "https://github.com/AadritIND/syncbeat",
+    "liveUrl": "https://syncbeatt.vercel.app",
     "codeSnippet": {
       "lang": "javascript",
-      "filename": "apex.js",
-      "code": "// Formula-1 — APEX Race Culture data layer\nexport const BACKENDS = ['races', 'drivers', 'constructors'];\nexport const fetchSeason = (year, backend) =>\n  BACKENDS.includes(backend) ? api(`/${year}/${backend}`) : null;"
-    },
-    "benchmark": "MULTI-BACKEND"
+      "filename": "index.js",
+      "code": "// syncbeat — syncBeat - listen together, perfectly in sync. Windows app with Cloudflare room relay and instant room cleanup.\nexport const REPO = {\n  name: 'syncbeat',\n  owner: 'AadritIND',\n  status: 'active',\n};"
+    }
+  },
+  {
+    "category": "TOOLS",
+    "categoryLabel": "Developer Tool",
+    "tagline": "ClipDeck - a local-first Windows clipboard index with an ink-and-paper deck.",
+    "description": "ClipDeck - a local-first Windows clipboard index with an ink-and-paper deck.",
+    "language": "JavaScript",
+    "tags": [
+      "JavaScript",
+      "GitHub"
+    ],
+    "status": "active",
+    "id": "clipdeck",
+    "name": "Clipdeck",
+    "githubUrl": "https://github.com/AadritIND/Clipdeck",
+    "liveUrl": "https://clipdeck-brown.vercel.app",
+    "codeSnippet": {
+      "lang": "javascript",
+      "filename": "index.js",
+      "code": "// Clipdeck — ClipDeck - a local-first Windows clipboard index with an ink-and-paper deck.\nexport const REPO = {\n  name: 'Clipdeck',\n  owner: 'AadritIND',\n  status: 'active',\n};"
+    }
   },
   {
     "category": "EXPERIMENTS",
@@ -51,6 +70,53 @@ export const PROJECTS: Project[] = [
       "code": "# Aadrit\n\nFull-Stack Developer · Cybersecurity & Ethical Hacking · AI/ML explorer\n\n> Passionate about understanding technology deeply —\n> not just using it, but taking it apart."
     },
     "benchmark": "PROFILE HUB"
+  },
+  {
+    "category": "APPS",
+    "categoryLabel": "Application",
+    "tagline": "Aegis — a liquid-glass desktop vault for passwords, API keys and secrets.",
+    "description": "Aegis — a liquid-glass desktop vault for passwords, API keys and secrets.",
+    "language": "TypeScript",
+    "tags": [
+      "electron",
+      "encryption",
+      "local-first",
+      "password-manager",
+      "privacy"
+    ],
+    "status": "active",
+    "id": "aegis",
+    "name": "Aegis",
+    "githubUrl": "https://github.com/AadritIND/Aegis",
+    "liveUrl": "https://aegissvault.vercel.app/",
+    "codeSnippet": {
+      "lang": "javascript",
+      "filename": "index.js",
+      "code": "// Aegis — Aegis — a liquid-glass desktop vault for passwords, API keys and secrets.\nexport const REPO = {\n  name: 'Aegis',\n  owner: 'AadritIND',\n  status: 'active',\n};"
+    }
+  },
+  {
+    "category": "WEBSITES",
+    "categoryLabel": "F1 Fan Site",
+    "tagline": "APEX Race Culture — multi-backend Formula 1 fan site",
+    "description": "APEX Race Culture — a multi-backend Formula 1 fan site for race culture, season data and visuals.",
+    "language": "JavaScript",
+    "tags": [
+      "F1",
+      "Fan Site",
+      "Multi-Backend"
+    ],
+    "status": "active",
+    "id": "formula-1",
+    "name": "Formula-1",
+    "githubUrl": "https://github.com/AadritIND/Formula-1",
+    "liveUrl": "https://formularace.vercel.app",
+    "codeSnippet": {
+      "lang": "javascript",
+      "filename": "apex.js",
+      "code": "// Formula-1 — APEX Race Culture data layer\nexport const BACKENDS = ['races', 'drivers', 'constructors'];\nexport const fetchSeason = (year, backend) =>\n  BACKENDS.includes(backend) ? api(`/${year}/${backend}`) : null;"
+    },
+    "benchmark": "MULTI-BACKEND"
   },
   {
     "category": "APPS",
